@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Voice Authentication Login</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.container{
+    background:white;
+    padding:40px;
+    width:400px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+h2{
+    margin-bottom:25px;
+    color:#2c3e50;
+}
+
+input{
+    width:90%;
+    padding:10px;
+    margin:12px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:200px;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    border-radius:6px;
+    background:#2980b9;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+.back{
+    display:block;
+    margin-top:20px;
+    text-decoration:none;
+    color:#2980b9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Voice Authentication Login</h2>
+
+<form method="POST">
+
+<label>Account Number</label><br>
+<input type="text" name="account" placeholder="Enter your account number" required>
+
+<br>
+
+<button type="submit">Verify Voice</button>
+
+</form>
+
+<a href="/" class="back">⬅ Back to Home</a>
+
+</div>
+
+</body>
+
+</html>
